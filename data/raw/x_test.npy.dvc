@@ -1,0 +1,9 @@
+outs:
+- md5: 7942b66f2197f22a8ed486c6bc205255
+  size: 7840128
+  hash: md5
+  path: x_test.npy
+
+ meta:
+    version: v0.1
+    date: 2026-01-18
