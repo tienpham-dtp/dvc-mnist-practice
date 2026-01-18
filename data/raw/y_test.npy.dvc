@@ -4,6 +4,6 @@ outs:
   hash: md5
   path: y_test.npy
 
- meta:
-    version: v0.1
-    date: 2026-01-18
+meta:
+  version: v0.1
+  date: 2025-01-18

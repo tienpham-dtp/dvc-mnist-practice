@@ -5,5 +5,5 @@ outs:
   path: x_train_v1.npy
 
 meta:
-    version: v0.1
-    date: 2026-01-18
+  version: v0.1
+  date: 2025-01-18
